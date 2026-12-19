@@ -93,7 +93,7 @@ Workbook: `Dashboard Validation.xlsx`. Test log: `validation-template-completed.
 
 | ID | Scenario | Result |
 |---|---|---|
-| T01 (T01a-d) | Normal input: no filter, region, month, region + month, hand-calculated subset | Pass |
+| T01 | Normal input: no filter, region, month, region + month, hand-calculated subset | Pass |
 | T02 | Missing or empty input: blank `unit_price` and invalid dates are excluded | Pass |
 | T03 | Constraint violations: duplicate rows, bad dates, category whitespace and case | Pass |
 
